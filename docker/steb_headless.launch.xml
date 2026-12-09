@@ -1,0 +1,9 @@
+<launch>
+  <!-- Same as steb_planner/launch/steb_planner_test.launch.xml, without RViz -->
+  <node pkg="steb_planner" exec="steb_planner_test" name="steb_planner_test" output="screen">
+    <remap from="~/input/objects" to="/perception/object_recognition/objects"/>
+    <remap from="~/input/path" to="/planning/scenario_planning/lane_driving/behavior_planning/path"/>
+    <remap from="~/output/path" to="/planning/scenario_planning/trajectory"/>
+    <param name="use_sim_time" value="true"/>
+  </node>
+</launch>
